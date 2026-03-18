@@ -93,7 +93,7 @@ Results are directly comparable with the methods from Project 1:
 ## Project Structure
 
 ```text
-neural_lsh/
+.
 ├── project1/
 │   ├── Makefile
 │   ├── include/
@@ -106,12 +106,13 @@ neural_lsh/
 │       ├── ivfflat.cpp
 │       ├── main.cpp
 │       └── utils.cpp
-└── src/
-    ├── dataset_parser.py
-    ├── graph_utils.py
-    ├── models.py
-    ├── nlsh_build.py
-    └── nlsh_search.py
+├── src/
+│   ├── dataset_parser.py
+│   ├── graph_utils.py
+│   ├── models.py
+│   ├── nlsh_build.py
+│   └── nlsh_search.py
+└── README.md
 ```
 
 ## Python Modules
